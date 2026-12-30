@@ -6,9 +6,10 @@ edition = "2021"
 [dependencies]
 eframe = { version = "0.31", default-features = false, features = ["glow", "default_fonts", "x11"] }
 serde = { version = "1", features = ["derive"] }
-rodio = { version = "0.21", default-features = false, features = ["playback", "symphonia-aac", "symphonia-isomp4"] }
+rodio = { version = "0.21", default-features = false, features = ["playback", "symphonia-aac", "symphonia-isomp4", "symphonia-mp3"] }
 ureq = { version = "2", features = ["json"] }
 serde_json = "1"
+global-hotkey = "0.7"
 image = { version = "0.25", default-features = false, features = ["jpeg", "png", "webp"] }
 
 [profile.release]
